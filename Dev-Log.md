@@ -3,7 +3,7 @@ Idea developed and started 1 July 2020. Currently still in progress.
 
 ## 1 July 2020 
 
-Peppa Pig says Oink Oink to dirty corrupt Portland Cops. Let's make an Arduino-based stuffed animal of Peppa Pig and have her recognize images of cops and reply to them. In theory the simple pseudocode would be along the lines of:
+Peppa Pig says Oink Oink to dirty corrupt Portland Cops. Let's make an Arduino-based stuffed animal of Peppa Pig and have her recognize images of cops and reply to them. Peppa Pig can be held up to cops in protests, and then she will reply, "Black Lives Matter". In theory the simple pseudocode would be along the lines of:
 ```
 if Camera detects() Police {play audio file};
 ```
